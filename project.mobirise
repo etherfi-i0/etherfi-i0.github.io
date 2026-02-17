@@ -1,0 +1,153 @@
+{
+  "settings": {
+    "name": "etherfi-i0",
+    "currentPage": "index.html",
+    "theme": {
+      "name": "startm5",
+      "title": "StartM5",
+      "titlePreset": "StartM5",
+      "styling": {
+        "primaryColor": "#9fe870",
+        "secondaryColor": "#ffd7ef",
+        "successColor": "#3a341c",
+        "infoColor": "#320707",
+        "warningColor": "#a0e2e1",
+        "dangerColor": "#ffea64",
+        "mainFont": "Inter Tight",
+        "display1Font": "Inter Tight",
+        "display1Size": 5,
+        "display2Font": "Inter Tight",
+        "display2Size": 4,
+        "display5Font": "Inter Tight",
+        "display5Size": 2,
+        "display7Font": "Inter Tight",
+        "display7Size": 1.4,
+        "display4Font": "Inter Tight",
+        "display4Size": 1.4,
+        "isRoundedImages": true,
+        "isRoundedButtons": true,
+        "isLargeButtons": true,
+        "isGhostButtonBorder": true,
+        "underlinedLinks": false,
+        "isAnimatedOnScroll": false,
+        "isScrollToTopButton": false
+      }
+    },
+    "path": "@PROJECT_PATH@",
+    "versionFirst": "6.1.12",
+    "siteFonts": [
+      {
+        "css": "'Inter Tight', sans-serif",
+        "name": "Inter Tight",
+        "url": "https://fonts.googleapis.com/css?family=Inter+Tight:100,200,300,400,500,600,700,800,900,100i,200i,300i,400i,500i,600i,700i,800i,900i"
+      }
+    ],
+    "favicon": "@PROJECT_PATH@/assets/images/etherfi-favicon-1.png",
+    "robotsSwitcher": true,
+    "robotsText": "User-agent: *\nDisallow: /cgi-bin\nSitemap: https://etherfi-i0.github.io/sitemap.xml/",
+    "sitemapSwitcher": true,
+    "siteUrl": "https://etherfi-i0.github.io/",
+    "sitemapSwitcherAuto": "on",
+    "mbrsiteDomain": "sgzbbyrgkb",
+    "imageResize": false,
+    "usedWebp": false,
+    "cookiesAlert": false,
+    "gdpr": false,
+    "uniqCompNum": 2,
+    "versionPublish": "6.1.12"
+  },
+  "pages": {
+    "index.html": {
+      "settings": {
+        "main": true,
+        "title": "Etherfi - Home Official Website",
+        "meta_descr": "ether.fi is a decentralized liquid staking and restaking protocol on Ethereum, enabling users to earn rewards, maintain self-custody, and access DeFi liquidity.",
+        "header_custom": "",
+        "footer_custom": "",
+        "html_before": ""
+      },
+      "components": [
+        {
+          "alias": false,
+          "_styles": {
+            "background-color": "@bgColor",
+            "padding-top": "(@paddingTop * 15px)",
+            "padding-bottom": "(@paddingBottom * 15px)",
+            "img": {
+              "object-fit": "contain",
+              "border-radius": "0 !important"
+            }
+          },
+          "_name": "image04",
+          "_sourceTheme": "startm5",
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"image03\" group=\"Image & Video\">\n    <mbr-parameters>\n        <header>Size</header>\n        <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"10\" value=\"0\" step=\"1\">\n        <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"10\" value=\"0\" step=\"1\">\n        <header>Show/Hide</header>\n        <input type=\"checkbox\" title=\"Caption\" name=\"showText\">\n        <header>Background</header>\n        <input type=\"color\" title=\"Color\" name=\"bgColor\" value=\"#ffffff\">\n    </mbr-parameters>\n\n    <div class=\"image-block m-auto\">\n        <a href=\"https://www.ether.fi/\"><img src=\"@PROJECT_PATH@/assets/images/ether-fi.png\" alt=\"ether.fi\"></a>\n        <div mbr-if=\"showText\">\n            <p class=\"mbr-text mt-4 pb-4 align-center mbr-fonts-style\" mbr-theme-style=\"display-7\" data-app-selector=\".mbr-text\">\n                Unlock your true path!\n            </p>\n        </div>\n    </div>\n</section>",
+          "_cid": "vbsGqWDued",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {},
+          "_anchor": "image04-0"
+        },
+        {
+          "alias": false,
+          "_styles": {
+            "& when not (@fullScreen)": {
+              "padding-top": "(@paddingTop * 1rem)",
+              "padding-bottom": "(@paddingBottom * 1rem)"
+            },
+            "& when (@bg-type = \"color\")": {
+              "background-color": "@bg-value"
+            },
+            "& when (@bg-type = \"image\")": {
+              "background-image": "url(@bg-value)"
+            },
+            ".mbr-fallback-image.disabled": {
+              "display": "none"
+            },
+            ".mbr-fallback-image": {
+              "display": "block",
+              "background-size": "cover",
+              "background-position": "center center",
+              "width": "100%",
+              "height": "100%",
+              "position": "absolute",
+              "top": "0",
+              "& when (@bg-type = 'video')": {
+                "background-image": "url(@fallBackImage)"
+              }
+            },
+            ".card-wrapper": {
+              "background": "@wrapBgColor",
+              "@media (max-width: 767px)": {
+                "padding": "2rem 1.5rem"
+              },
+              "@media (min-width: 768px) and (max-width: 991px)": {
+                "padding": "2.25rem"
+              },
+              "@media (min-width: 992px)": {
+                "padding": "4rem"
+              }
+            },
+            ".mbr-text, .mbr-section-btn": {
+              "color": "#000000",
+              "text-align": "left"
+            },
+            ".card-title, .card-box": {
+              "text-align": "left",
+              "color": "#000000"
+            }
+          },
+          "_name": "article07",
+          "_sourceTheme": "startm5",
+          "_customHTML": "<section data-bs-version=\"5.1\" class=\"article07\" group=\"Article\" data-bg-video=\"{{bg.type == 'video' && bg.value.url}}\" mbr-class=\"{\n    'mbr-fullscreen': fullScreen,\n    'mbr-parallax-background': bg.parallax}\">\n  <mbr-parameters>\n    <header>Size</header>\n    <input type=\"checkbox\" title=\"Full Screen\" name=\"fullScreen\">\n    <input type=\"checkbox\" title=\"Full Width\" name=\"fullWidth\">\n    <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"10\" step=\"1\" value=\"5\">\n    <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"10\" step=\"1\" value=\"5\">\n    <input type=\"range\" inline title=\"Content Width\" name=\"contentWidth\" min=\"8\" max=\"12\" step=\"1\" value=\"10\">\n    <header>Show/Hide</header>\n    <input type=\"checkbox\" title=\"Title\" name=\"showTitle\" checked>\n    <input type=\"checkbox\" title=\"Subtitle\" name=\"showSubtitle\" checked>\n    <input type=\"checkbox\" title=\"Text\" name=\"showText\" checked>\n    <input type=\"checkbox\" title=\"Buttons\" name=\"showButtons\">\n    <input type=\"color\" title=\"Wrap Bg\" name=\"wrapBgColor\" value=\"#ffffff\">\n    <header>Background</header>\n    <fieldset type=\"background\" name=\"bg\" parallax>\n      <input type=\"image\" title=\"Image\" value=\"../_images/background1.jpg\" parallax>\n      <input type=\"color\" title=\"Color\" value=\"#edefeb\" selected>\n      <input type=\"video\" title=\"Video\" value=\"https://vimeo.com/428046504\">\n    </fieldset>\n    <header condition=\"bg.type === 'video'\">Fallback Image</header>\n    <input type=\"image\" title=\"Fallback Image\" value=\"../_images/background1.jpg\" name=\"fallBackImage\" condition=\"bg.type === 'video'\">\n    <input type=\"checkbox\" title=\"Overlay\" name=\"overlay\" condition=\"bg.type !== 'color'\" checked>\n    <input type=\"color\" title=\"Overlay Color\" name=\"overlayColor\" value=\"#ffffff\" condition=\"overlay && bg.type !== 'color'\">\n    <input type=\"range\" inline title=\"Opacity\" name=\"overlayOpacity\" min=\"0\" max=\"1\" step=\"0.1\" value=\"0.3\" condition=\"overlay && bg.type !== 'color'\">\n  </mbr-parameters>\n\n  <div class=\"mbr-fallback-image disabled\" mbr-if=\"bg.type == 'video'\"></div>\n  <div class=\"mbr-overlay\" mbr-if=\"overlay && bg.type!== 'color'\" mbr-style=\"{'opacity': overlayOpacity, 'background-color': overlayColor}\"></div>\n  <div mbr-class=\"{'container': !fullWidth, 'container-fluid': fullWidth}\">\n    <div class=\"row justify-content-center\">\n      <div class=\"card col-md-12 col-lg-{{contentWidth}}\">\n        <div class=\"card-wrapper\">\n          <h3 class=\"card-title mbr-fonts-style mbr-white mt-3 mb-4\" mbr-theme-style=\"display-2\" mbr-if=\"showTitle\" data-app-selector=\".card-title, .card-box\">\n            <b><a href=\"https://www.ether.fi/\" class=\"text-primary\">Etherfi </a>- Home Official Website</b></h3>\n          <div class=\"row card-box align-left\">\n            <div class=\"item features-without-image col-12\">\n              <div class=\"item-wrapper\">\n                <h4 class=\"mbr-section-subtitle mbr-fonts-style mb-3\" mbr-if=\"showSubtitle\" data-app-selector=\".mbr-section-subtitle\" mbr-theme-style=\"display-5\"><b><a href=\"https://www.ether.fi/\" class=\"text-primary\">Ether.fi</a>: Transforming Ethereum Staking and DeFi Access</b></h4>\n                <p class=\"mbr-text mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-if=\"showText\" data-app-selector=\".mbr-text, .mbr-section-btn\">ether.fi is a non-custodial decentralized finance platform focused on Ethereum staking and liquidity solutions. Launched in 2023, its core mission is to let users save, grow, and spend their crypto while maintaining full control over their assets — a key differentiator in the world of DeFi.<br><br><b>🔗 What Is <a href=\"https://www.ether.fi/\" class=\"text-primary\">ether.fi </a>?<br></b><br>At its heart, <a href=\"https://www.ether.fi/\" class=\"text-primary\">ether.fi</a> is a liquid staking and restaking protocol built on the Ethereum blockchain. It enables users to stake ETH (Ethereum) and receive a liquid token — commonly called <b>eETH </b>or <b>weETH </b>— that represents their staked assets plus ongoing rewards. These tokens can be freely used within the wider DeFi ecosystem, offering liquidity that traditional staking lacks.<br><br>The platform is non-custodial, meaning users retain control of their private keys and staking credentials throughout the process — a crucial aspect of self-sovereignty and security in crypto.<br><br>💡 How It Works<br><br>When a user stakes ETH on <a href=\"https://www.ether.fi/\" class=\"text-primary\">ether.fi</a>:<br>. <b>ETH is deposited</b> into the protocol.<br>. Users receive a liquid token <b>(eETH/weETH)</b> that represents their staked ETH.<br>. The staked ETH is automatically restaked using advanced infrastructure like <b>EigenLayer </b>to&nbsp; &nbsp; &nbsp;generate additional rewards.<br>. <b>eETH/weETH</b> can be used in decentralized finance apps — for trading, lending, or yield strategies — without sacrificing staking rewards.<br><br>This multi-layer rewards model — combining base Ethereum staking, restaking, and DeFi yield opportunities — aims to maximize returns for users.<br><br><b>🔐 Security and Decentralization<br></b><br>A major selling point for <a href=\"https://www.ether.fi/\" class=\"text-primary\">ether.fi</a> is its emphasis on user sovereignty and decentralized operations:<br><br><b>. Non-custodial design</b> ensures users keep their private keys, reducing counterparty risk.<br><b>. Distributed validator technology (DVT)</b> enhances decentralization and security by spreading validator control across multiple participants.<br><b>. </b>Smart contracts are audited and open-source, allowing public verification of the protocol’s integrity.<br><br><b>📈 Token and Governance: ETHFI<br></b><br><a href=\"https://www.ether.fi/\" class=\"text-primary\">ether.fi</a> also has a native governance token called <b>ETHFI</b>. Launched in March 2024, the token allows holders to participate in protocol decisions, such as staking strategies, treasury management, and upgrades.<br><br>Holding ETHFI ties users into the ecosystem’s long-term health and growth. The protocol employs mechanisms like token burning and fee distribution to align token value with platform performance.<br><br><b>🪙 Real-World Finance + Web3 Integration<br></b><br>Beyond staking, <a href=\"https://www.ether.fi/\" class=\"text-primary\">ether.fi</a> is expanding into everyday financial use cases. Among its innovative features:<br><br>. A crypto-backed credit card that lets users spend crypto at millions of merchants worldwide, with cashback rewards.<br>. Loyalty programs and membership benefits that bridge DeFi activity with real-world perks.<br><br>These features aim to make crypto assets more functional outside pure investment or trading contexts.<br><br><b>📊 Growth and Adoption<br></b><br><a href=\"https://www.ether.fi/\" class=\"text-primary\">Ether.fi</a> has rapidly grown to become one of the largest liquid staking protocols on Ethereum, with billions of dollars in assets under management. Its composability across DeFi — with integrations into hundreds of protocols and exchanges — underscores its prominence within the ecosystem.<br><br><b>⚠️ Risks and Considerations<br></b><br>As with any DeFi protocol, there are risks to be aware of:<br><br><b>. Smart contract vulnerabilities</b> are inherent in blockchain systems, though audits help mitigate them.<br><b>. Restaking mechanics</b> and integration with systems like <b>EigenLayer </b>introduce additional complexity and potential slashing risks.<br><b>. </b>Liquidity tokens like <b>eETH/weETH</b> are subject to market dynamics and may fluctuate relative to ETH price.<br><br>Users should always conduct their own research before participating.<br><br><b>🧭 Conclusion<br></b><br><a href=\"https://www.ether.fi/\" class=\"text-primary\">Ether.fi </a>stands out in the evolving world of Ethereum staking and decentralized finance by blending self-custody, liquidity, and yield optimization. Its suite of products — from liquid staking to integrated spending tools — reflects a broader trend toward making crypto assets more versatile, while preserving the core principles of decentralization.<br><br>Whether you’re a long-term staker, active DeFi participant, or crypto enthusiast exploring next-generation financial infrastructure, ether.fi represents a compelling chapter in the growth of Web3 finance.</p>\n              </div>\n            </div>\n            \n            \n            \n          </div>\n          <div mbr-buttons mbr-theme-style=\"display-7\" class=\"mbr-section-btn\" mbr-if=\"showButtons\" data-toolbar=\"-mbrBtnMove\">\n            <a class=\"btn btn-primary\" href=\"https://mobiri.se\" data-app-placeholder=\"Type Text\">Start Now</a>\n          </div>\n        </div>\n      </div>\n    </div>\n  </div>\n</section>",
+          "_cid": "vbsGrSUxRF",
+          "_anchor": "article07-1",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {}
+        }
+      ]
+    }
+  }
+}
